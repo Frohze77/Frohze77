@@ -32,3 +32,13 @@
 ### 🚀 Featured Project
 
 - **[Student Management System (Full-Stack)](https://github.com/Frohze77/student-management-system)** — ระบบบริหารจัดการข้อมูลนักเรียนและวิเคราะห์ผลการเรียน พัฒนาด้วย React + Spring Boot REST API
+
+- ---
+
+### 🐍 My Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frohze77/Frohze77/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Frohze77/Frohze77/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Frohze77/Frohze77/output/github-contribution-grid-snake.svg" />
+</picture>
