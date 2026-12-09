@@ -1,5 +1,5 @@
 <!-- แบนเนอร์คลื่นขยับได้ด้านบนสุด -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Sittipong%20Intisaen&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Frohze77%20|%20Computer%20Science%20Student&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Sittipong%20Intisaen&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Frohze77%20|%20Computer%20Science%20&descAlignY=58)
 
 <!-- ตัวหนังสือพิมพ์ดีดขยับได้ -->
 <p align="center">
