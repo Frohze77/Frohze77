@@ -58,17 +58,6 @@
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
 </p>
 
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| **[Student Management System](https://github.com/Frohze77/student-management-system)** | ระบบบริหารจัดการข้อมูลนักเรียนและวิเคราะห์ผลการเรียนแบบ Full-Stack | `React` `Spring Boot` `REST API` |
-| **[Jodngern](https://github.com/Frohze77/jodngern)** | เว็บแอปพลิเคชันช่วยบันทึกรายรับ-รายจ่ายและจัดการการเงินส่วนบุคคล | `JavaScript` `HTML` `CSS` |
-| **Dairy Coop Mobile & API** *(Private)* | แอปพลิเคชันรายงานน้ำนมดิบ, ค้นหา/เซฟสลิปบิล, ระบบแจ้งเตือน FCM และกล่องจดหมายบิลแก้ย้อนหลัง | `Flutter` `Spring Boot` `MariaDB` `Firebase` |
-
----
 
 ### 📊 GitHub Stats
 
